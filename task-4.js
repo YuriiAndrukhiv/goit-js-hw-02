@@ -1,12 +1,10 @@
 const formatString = function (string) {
-  let formatString = '';
+  //   if (string.length > 40) {
+  //     return string.slice(0, 40) + '...';
+  //   }
+  //   return string;
 
-  if (string.length <= 40) {
-    formatString = string;
-  } else if (string.length > 40) {
-    formatString = string.slice(0, 40) + '...';
-  }
-  return formatString;
+  return string.length <= 40 ? string : string.slice(0, 40) + '...';
 };
 
 console.log(formatString('Curabitur ligula sapien, tincidunt non.'));
