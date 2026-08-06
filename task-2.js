@@ -1,10 +1,8 @@
 const calculateEngravingPrice = function (message, pricePerWord) {
-  // твій код
+  const pricePerMessage = message.split(' ').length * pricePerWord;
+  return pricePerMessage;
 };
 
-/*
- * Виклич функції для перевірки працездатності твоєї реалізації.
- */
 console.log(
   calculateEngravingPrice(
     'Proin sociis natoque et magnis parturient montes mus',
